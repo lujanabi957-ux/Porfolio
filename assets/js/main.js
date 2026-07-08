@@ -216,5 +216,9 @@
   }
   window.addEventListener('load', navmenuScrollspy);
   document.addEventListener('scroll', navmenuScrollspy);
-
 })();
+
+window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
